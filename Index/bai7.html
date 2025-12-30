@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><title>Async Await</title></head>
+<body>
+<h1>Async / Await</h1>
+
+<p>Async/Await giúp xử lý bất đồng bộ dễ đọc hơn.</p>
+
+<pre>
+async function loadData() {
+  const res = await fetch("api/data");
+  const data = await res.json();
+}
+</pre>
+</body>
+</html>
